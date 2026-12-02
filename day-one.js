@@ -1,6 +1,7 @@
 // Part One
 
-let hash = {};const res = await fetch('https://adventofcode.com/2026/day/1/input');
+let hash = {};
+const res = await fetch('https://adventofcode.com/2026/day/1/input');
 const text = await res.text();
 const data = text.trim().split('\n').map(Number);
 
